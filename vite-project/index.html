@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Employee Directory</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #6a11cb, #2575fc);
+      color: white;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    h1 {
+      margin-top: 40px;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    p {
+      margin-top: 5px;
+      opacity: 0.8;
+    }
+
+    .directory {
+      width: 90%;
+      max-width: 400px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background-color: #111;
+      padding: 15px 20px;
+      border-radius: 10px;
+      margin-bottom: 15px;
+      border-left: 4px solid transparent;
+    }
+
+    .card h2 {
+      margin: 0;
+      font-size: 18px;
+      color: white;
+    }
+
+    .card p {
+      margin: 5px 0;
+      font-size: 14px;
+      color: #aaa;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 10px;
+      font-size: 12px;
+      margin-top: 5px;
+      color: white;
+    }
+
+    /* Department colors */
+    .engineering { border-color: #2196f3; }
+    .engineering .tag { background-color: #2196f3; }
+
+    .marketing { border-color: #9c27b0; }
+    .marketing .tag { background-color: #9c27b0; }
+
+    .sales { border-color: #4caf50; }
+    .sales .tag { background-color: #4caf50; }
+
+    .hr { border-color: #ff9800; }
+    .hr .tag { background-color: #ff9800; }
+  </style>
+</head>
+<body>
+  <h1>Employee Directory</h1>
+  <p>5 team members</p>
+
+  <div class="directory">
+    <div class="card engineering">
+      <h2>John Doe</h2>
+      <p>32 years old</p>
+      <span class="tag">Engineering</span>
+    </div>
+
+    <div class="card marketing">
+      <h2>Jane Smith</h2>
+      <p>28 years old</p>
+      <span class="tag">Marketing</span>
+    </div>
+
+    <div class="card sales">
+      <h2>Michael Brown</h2>
+      <p>35 years old</p>
+      <span class="tag">Sales</span>
+    </div>
+
+    <div class="card hr">
+      <h2>Sarah Johnson</h2>
+      <p>30 years old</p>
+      <span class="tag">HR</span>
+    </div>
+  </div>
+</body>
+</html>
